@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_28_112519) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_05_114248) do
   create_table "blogs", force: :cascade do |t|
     t.string "title"
     t.datetime "start_time"
@@ -47,16 +47,4 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_28_112519) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
-
-  create_table "tweet_tag_relations", force: :cascade do |t|
-    t.integer "post_id", null: false
-    t.integer "tag_id", null: false
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-    t.index ["post_id"], name: "index_tweet_tag_relations_on_post_id"
-    t.index ["tag_id"], name: "index_tweet_tag_relations_on_tag_id"
-  end
-
-  add_foreign_key "tweet_tag_relations", "posts"
-  add_foreign_key "tweet_tag_relations", "tags"
 end
