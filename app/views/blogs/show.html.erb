@@ -1,0 +1,22 @@
+<h1>予定詳細</h1>
+
+<p>
+  <strong>タイトル：</strong>
+  <%= @blog.title %>
+</p>
+
+<p>
+  <strong>日時：</strong>
+  <%= @blog.start_time.strftime("%Y-%m-%d %H:%M") %>
+</p>
+
+<p>
+  <strong>内容：</strong>
+  <%= @blog.content %>
+</p>
+
+<%= link_to "編集", edit_blog_path(@blog) %>
+<%= link_to "カレンダーに戻る", blogs_path %>
+
+<%= button_to "削除", blog_path(@blog), method: :delete,
+    data: { turbo_confirm: "本当に削除しますか？" } %>

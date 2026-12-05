@@ -1,0 +1,48 @@
+<h1>カレンダー</h1>
+
+<%= link_to "予定を追加", new_blog_path %>
+
+<%= month_calendar events: @blogs do |date, blogs| %>
+  <%= date.day %>
+
+  <% blogs.each do |blog| %>
+    <div>
+      <%= link_to blog.title, blog_path(blog) %>
+    </div>
+  <% end %>
+<% end %>
+
+<div data-controller="search">
+
+  <h1>大学一覧</h1>
+
+  <!-- 検索フォーム -->
+  <input
+    type="text"
+    id="search"
+    placeholder="大学名を入力してください"
+    data-action="input->search#search"
+  >
+
+  <!-- 検索対象 -->
+  <div class="item">
+    <h3>東京大学</h3>
+    <p>国立大学</p>
+  </div>
+
+  <div class="item">
+    <h3>早稲田大学</h3>
+    <p>私立大学</p>
+  </div>
+
+  <div class="item">
+    <h3>埼玉大学</h3>
+    <p>国立大学</p>
+  </div>
+
+  <div class="item">
+    <h3>東洋大学</h3>
+    <p>私立大学</p>
+  </div>
+
+</div>

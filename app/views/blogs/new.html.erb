@@ -1,0 +1,49 @@
+<h1>予定を作成</h1>
+
+<%= form_with model: @blog do |form| %>
+
+  <div>
+    <%= form.label :title, "タイトル" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :start_time, "日時" %>
+    <%= form.datetime_local_field :start_time %>
+  </div>
+
+  <div>
+    <%= form.label :university_name, "大学名" %>
+    <%= form.text_field :university_name %>
+  </div>
+
+  <div>
+    <%= form.label :prefecture, "都道府県" %>
+    <%= form.text_field :prefecture %>
+  </div>
+
+  <div>
+    <%= form.label :access, "アクセス" %>
+    <%= form.text_field :access %>
+  </div>
+
+  <div>
+    <%= form.label :x_url, "X URL" %>
+    <%= form.text_field :x_url %>
+  </div>
+
+  <div>
+    <%= form.label :instagram_url, "Instagram URL" %>
+    <%= form.text_field :instagram_url %>
+  </div>
+
+  <div>
+    <%= form.label :hp_url, "HP URL" %>
+    <%= form.text_field :hp_url %>
+  </div>
+
+  <%= form.submit "作成する" %>
+
+<% end %>
+
+<%= link_to "カレンダーに戻る", blogs_path %>

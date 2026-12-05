@@ -1,0 +1,30 @@
+<h1>イベント一覧</h1>
+
+<%= link_to "イベントを登録する", new_event_path %>
+
+<h2>イベント開催場所マップ</h2>
+
+<div
+  id="all-events-map"
+  data-controller="index-map"
+  data-index-map-markers-value="<%= @events.map { |event|
+    {
+      id: event.id,
+      name: event.name,
+      latitude: event.latitude,
+      longitude: event.longitude
+    }
+  }.to_json %>"
+></div>
+
+<h2>登録されているイベント</h2>
+
+<% @events.each do |event| %>
+  <div>
+    <h3>
+      <%= link_to event.name, event_path(event) %>
+    </h3>
+
+    <p><%= event.address %></p>
+  </div>
+<% end %>

@@ -1,0 +1,16 @@
+<h1><%= @event.name %></h1>
+
+<p>開催場所：<%= @event.address %></p>
+
+<h2>開催場所の地図</h2>
+
+<div
+  id="map"
+  data-controller="map"
+  data-map-latitude-value="<%= @event.latitude %>"
+  data-map-longitude-value="<%= @event.longitude %>"
+></div>
+
+<%= link_to "イベントを編集する", edit_event_path(@event) %>
+
+<%= link_to "イベント一覧へ戻る", events_path %>

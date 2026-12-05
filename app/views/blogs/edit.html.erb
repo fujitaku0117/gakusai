@@ -1,0 +1,24 @@
+<h1>予定を編集</h1>
+
+<%= form_with model: @blog do |form| %>
+
+  <div>
+    <%= form.label :title, "タイトル" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :start_time, "日時" %>
+    <%= form.datetime_local_field :start_time %>
+  </div>
+
+  <div>
+    <%= form.label :content, "内容" %>
+    <%= form.text_area :content %>
+  </div>
+
+  <%= form.submit "更新する" %>
+
+<% end %>
+
+<%= link_to "カレンダーに戻る", blogs_path %>

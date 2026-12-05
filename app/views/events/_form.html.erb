@@ -1,0 +1,50 @@
+<%= form_with model: event do |form| %>
+  <div>
+    <%= form.label :name, "イベント名" %>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.label :address, "開催場所の住所" %>
+    <%= form.text_field :address %>
+  </div>
+
+  <h2>開催場所を地図で指定</h2>
+
+  <div>
+    <input
+      type="text"
+      id="place-search"
+      placeholder="場所や住所を入力"
+    >
+
+    <button type="button" id="search-button">
+      検索
+    </button>
+  </div>
+
+  <div
+    id="map"
+    data-controller="map"
+    data-map-latitude-value="<%= event.latitude || 35.6812 %>"
+    data-map-longitude-value="<%= event.longitude || 139.7671 %>"
+    data-map-editable-value="true"
+  ></div>
+
+  <p>
+    緯度：
+    <span id="latitude">未選択</span>
+  </p>
+
+  <p>
+    経度：
+    <span id="longitude">未選択</span>
+  </p>
+
+  <%= form.hidden_field :latitude, id: "latitude-input" %>
+  <%= form.hidden_field :longitude, id: "longitude-input" %>
+
+  <div>
+    <%= form.submit "イベントを保存する" %>
+  </div>
+<% end %>
