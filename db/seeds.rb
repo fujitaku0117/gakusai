@@ -1,7 +1,8 @@
-festivals = [
+fesfestivals = [
   # ==================== 東京都（国公立） ====================
   {
     university_name: "東京大学 駒場キャンパス",
+    university_kana: "とうきょうだいがく こまばきゃんぱす",
     title: "駒場祭",
     prefecture: "東京都",
     category: "国公立",
@@ -15,6 +16,7 @@ festivals = [
   },
   {
     university_name: "東京大学 本郷キャンパス",
+    university_kana: "とうきょうだいがく ほんごうきゃんぱす",
     title: "五月祭",
     prefecture: "東京都",
     category: "国公立",
@@ -28,6 +30,7 @@ festivals = [
   },
   {
     university_name: "一橋大学 国立キャンパス",
+    university_kana: "ひとつばしだいがく くにたちきゃんぱす",
     title: "一橋祭",
     prefecture: "東京都",
     category: "国公立",
@@ -41,6 +44,7 @@ festivals = [
   },
   {
     university_name: "東京科学大学 大岡山キャンパス",
+    university_kana: "とうきょうかがくだいがく おおおかやまきゃんぱす",
     title: "工大祭",
     prefecture: "東京都",
     category: "国公立",
@@ -54,6 +58,7 @@ festivals = [
   },
   {
     university_name: "東京外国語大学 府中キャンパス",
+    university_kana: "とうきょうがいこくごだいがく ふちゅうきゃんぱす",
     title: "外語祭",
     prefecture: "東京都",
     category: "国公立",
@@ -67,6 +72,7 @@ festivals = [
   },
   {
     university_name: "お茶の水女子大学",
+    university_kana: "おちゃのみずじょしだいがく",
     title: "徽音祭",
     prefecture: "東京都",
     category: "国公立",
@@ -80,6 +86,7 @@ festivals = [
   },
   {
     university_name: "東京学芸大学 小金井キャンパス",
+    university_kana: "とうきょうがくげいだいがく こがねいきゃんぱす",
     title: "小金井祭",
     prefecture: "東京都",
     category: "国公立",
@@ -93,6 +100,7 @@ festivals = [
   },
   {
     university_name: "電気通信大学",
+    university_kana: "でんきつうしんだいがく",
     title: "調布祭",
     prefecture: "東京都",
     category: "国公立",
@@ -106,6 +114,7 @@ festivals = [
   },
   {
     university_name: "東京農工大学 小金井キャンパス",
+    university_kana: "とうきょうのうこうだいがく こがねいきゃんぱす",
     title: "農工祭",
     prefecture: "東京都",
     category: "国公立",
@@ -119,6 +128,7 @@ festivals = [
   },
   {
     university_name: "東京都立大学 南大沢キャンパス",
+    university_kana: "とうきょうとりつだいがく みなみおおさわきゃんぱす",
     title: "みやこ祭",
     prefecture: "東京都",
     category: "国公立",
@@ -134,6 +144,7 @@ festivals = [
   # ==================== 埼玉県（国公立） ====================
   {
     university_name: "埼玉大学",
+    university_kana: "さいたまだいがく",
     title: "むつめ祭",
     prefecture: "埼玉県",
     category: "国公立",
@@ -147,6 +158,7 @@ festivals = [
   },
   {
     university_name: "埼玉県立大学",
+    university_kana: "さいたまけんりつだいがく",
     title: "清透祭",
     prefecture: "埼玉県",
     category: "国公立",
@@ -162,6 +174,7 @@ festivals = [
   # ==================== 神奈川県（国公立） ====================
   {
     university_name: "横浜国立大学",
+    university_kana: "よこはまこくりつだいがく",
     title: "常盤祭",
     prefecture: "神奈川県",
     category: "国公立",
@@ -175,6 +188,7 @@ festivals = [
   },
   {
     university_name: "横浜市立大学 金沢八景キャンパス",
+    university_kana: "よこはましりつだいがく かなざわはっけいきゃんぱす",
     title: "浜大祭",
     prefecture: "神奈川県",
     category: "国公立",
@@ -188,6 +202,7 @@ festivals = [
   },
   {
     university_name: "神奈川県立保健福祉大学",
+    university_kana: "かながわけんりつほけんふくしだいがく",
     title: "よこすか汐風祭",
     prefecture: "神奈川県",
     category: "国公立",
@@ -203,6 +218,7 @@ festivals = [
   # ==================== 早慶上理（私立） ====================
   {
     university_name: "早稲田大学 早稲田キャンパス・戸山キャンパス",
+    university_kana: "わせだだいがく わせだきゃんぱす とやまきゃんぱす",
     title: "早稲田祭",
     prefecture: "東京都",
     category: "私立",
@@ -216,6 +232,7 @@ festivals = [
   },
   {
     university_name: "早稲田大学 西早稲田キャンパス",
+    university_kana: "わせだだいがく にしわせだきゃんぱす",
     title: "理工展",
     prefecture: "東京都",
     category: "私立",
@@ -229,6 +246,7 @@ festivals = [
   },
   {
     university_name: "早稲田大学 所沢キャンパス",
+    university_kana: "わせだだいがく ところざわきゃんぱす",
     title: "所沢キャンパス祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -242,6 +260,7 @@ festivals = [
   },
   {
     university_name: "慶應義塾大学 三田キャンパス",
+    university_kana: "けいおうぎじゅくだいがく みたきゃんぱす",
     title: "三田祭",
     prefecture: "東京都",
     category: "私立",
@@ -255,6 +274,7 @@ festivals = [
   },
   {
     university_name: "慶應義塾大学 矢上キャンパス",
+    university_kana: "けいおうぎじゅくだいがく やがみきゃんぱす",
     title: "矢上祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -268,6 +288,7 @@ festivals = [
   },
   {
     university_name: "慶應義塾大学 湘南藤沢キャンパス（SFC）",
+    university_kana: "けいおうぎじゅくだいがく しょうなんふじさわきゃんぱす",
     title: "秋祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -281,6 +302,7 @@ festivals = [
   },
   {
     university_name: "上智大学 四谷キャンパス",
+    university_kana: "じょうちだいがく よつやきゃんぱす",
     title: "ソフィア祭",
     prefecture: "東京都",
     category: "私立",
@@ -294,6 +316,7 @@ festivals = [
   },
   {
     university_name: "東京理科大学 神楽坂キャンパス",
+    university_kana: "とうきょうりかだいがく かぐらざかきゃんぱす",
     title: "理大祭（神楽坂地区）",
     prefecture: "東京都",
     category: "私立",
@@ -307,6 +330,7 @@ festivals = [
   },
   {
     university_name: "東京理科大学 葛飾キャンパス",
+    university_kana: "とうきょうりかだいがく かつしかきゃんぱす",
     title: "理大祭（葛飾地区）",
     prefecture: "東京都",
     category: "私立",
@@ -321,6 +345,7 @@ festivals = [
   # ==================== GMARCH（私立） ====================
   {
     university_name: "学習院大学",
+    university_kana: "がくしゅういんだいがく",
     title: "桜凛祭",
     prefecture: "東京都",
     category: "私立",
@@ -334,6 +359,7 @@ festivals = [
   },
   {
     university_name: "明治大学 和泉キャンパス",
+    university_kana: "めいじだいがく いずみきゃんぱす",
     title: "明大祭",
     prefecture: "東京都",
     category: "私立",
@@ -347,6 +373,7 @@ festivals = [
   },
   {
     university_name: "明治大学 生田キャンパス",
+    university_kana: "めいじだいがく いくたきゃんぱす",
     title: "生明祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -360,6 +387,7 @@ festivals = [
   },
   {
     university_name: "青山学院大学 青山キャンパス",
+    university_kana: "あおやまがくいんだいがく あおやまきゃんぱす",
     title: "青山祭",
     prefecture: "東京都",
     category: "私立",
@@ -373,6 +401,7 @@ festivals = [
   },
   {
     university_name: "青山学院大学 相模原キャンパス",
+    university_kana: "あおやまがくいんだいがく さがみはらきゃんぱす",
     title: "相模原祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -386,6 +415,7 @@ festivals = [
   },
   {
     university_name: "立教大学 池袋キャンパス",
+    university_kana: "りっきょうだいがく いけぶくろきゃんぱす",
     title: "St.Paul's Festival（SPF）",
     prefecture: "東京都",
     category: "私立",
@@ -399,6 +429,7 @@ festivals = [
   },
   {
     university_name: "立教大学 新座キャンパス",
+    university_kana: "りっきょうだいがく にいざきゃんぱす",
     title: "IVY Festa",
     prefecture: "埼玉県",
     category: "私立",
@@ -412,6 +443,7 @@ festivals = [
   },
   {
     university_name: "中央大学 多摩キャンパス",
+    university_kana: "ちゅうおうだいがく たまきゃんぱす",
     title: "白門祭",
     prefecture: "東京都",
     category: "私立",
@@ -425,6 +457,7 @@ festivals = [
   },
   {
     university_name: "法政大学 市ケ谷キャンパス",
+    university_kana: "ほうせいだいがく いちがやきゃんぱす",
     title: "自主法政祭",
     prefecture: "東京都",
     category: "私立",
@@ -438,6 +471,7 @@ festivals = [
   },
   {
     university_name: "法政大学 多摩キャンパス",
+    university_kana: "ほうせいだいがく たまきゃんぱす",
     title: "多摩祭",
     prefecture: "東京都",
     category: "私立",
@@ -452,6 +486,7 @@ festivals = [
   # ==================== 成成明学獨國武（私立） ====================
   {
     university_name: "成蹊大学",
+    university_kana: "せいけいだいがく",
     title: "欅祭",
     prefecture: "東京都",
     category: "私立",
@@ -465,6 +500,7 @@ festivals = [
   },
   {
     university_name: "成城大学",
+    university_kana: "せいじょうだいがく",
     title: "成城祭",
     prefecture: "東京都",
     category: "私立",
@@ -478,6 +514,7 @@ festivals = [
   },
   {
     university_name: "明治学院大学 白金キャンパス",
+    university_kana: "めいじがくいんだいがく しろかねきゃんぱす",
     title: "白金祭",
     prefecture: "東京都",
     category: "私立",
@@ -491,6 +528,7 @@ festivals = [
   },
   {
     university_name: "明治学院大学 横浜キャンパス",
+    university_kana: "めいじがくいんだいがく よこはまきゃんぱす",
     title: "戸塚まつり",
     prefecture: "神奈川県",
     category: "私立",
@@ -504,6 +542,7 @@ festivals = [
   },
   {
     university_name: "獨協大学",
+    university_kana: "どっきょうだいがく",
     title: "雄飛祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -517,6 +556,7 @@ festivals = [
   },
   {
     university_name: "國學院大學 渋谷キャンパス",
+    university_kana: "こくがくいんだいがく しぶやきゃんぱす",
     title: "若木祭",
     prefecture: "東京都",
     category: "私立",
@@ -530,6 +570,7 @@ festivals = [
   },
   {
     university_name: "武蔵大学",
+    university_kana: "むさしだいがく",
     title: "白雉祭",
     prefecture: "東京都",
     category: "私立",
@@ -545,6 +586,7 @@ festivals = [
   # ==================== 日東駒専（私立） ====================
   {
     university_name: "日本大学 文理学部（桜上水）",
+    university_kana: "にほんだいがく ぶんりがくぶ",
     title: "桜麗祭",
     prefecture: "東京都",
     category: "私立",
@@ -558,6 +600,7 @@ festivals = [
   },
   {
     university_name: "日本大学 法学部（水道橋）",
+    university_kana: "にほんだいがく ほうがくぶ",
     title: "法桜祭",
     prefecture: "東京都",
     category: "私立",
@@ -571,6 +614,7 @@ festivals = [
   },
   {
     university_name: "日本大学 商学部（砧）",
+    university_kana: "にほんだいがく しょうがくぶ",
     title: "砧祭",
     prefecture: "東京都",
     category: "私立",
@@ -584,6 +628,7 @@ festivals = [
   },
   {
     university_name: "日本大学 藝術学部（江古田）",
+    university_kana: "にほんだいがく げいじゅつがくぶ",
     title: "日芸祭",
     prefecture: "東京都",
     category: "私立",
@@ -597,6 +642,7 @@ festivals = [
   },
   {
     university_name: "日本大学 生物資源科学部（湘南）",
+    university_kana: "にほんだいがく せいぶつしげんかがくぶ",
     title: "藤桜祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -610,6 +656,7 @@ festivals = [
   },
   {
     university_name: "東洋大学 白山キャンパス",
+    university_kana: "とうようだいがく はくさんきゃんぱす",
     title: "白山祭",
     prefecture: "東京都",
     category: "私立",
@@ -623,6 +670,7 @@ festivals = [
   },
   {
     university_name: "東洋大学 川越キャンパス",
+    university_kana: "とうようだいがく かわごえきゃんぱす",
     title: "こもれび祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -636,6 +684,7 @@ festivals = [
   },
   {
     university_name: "東洋大学 朝霞キャンパス",
+    university_kana: "とうようだいがく あさかきゃんぱす",
     title: "朝霞祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -649,6 +698,7 @@ festivals = [
   },
   {
     university_name: "駒澤大学 駒沢キャンパス",
+    university_kana: "こまざわだいがく こまざわきゃんぱす",
     title: "オータムフェスティバル",
     prefecture: "東京都",
     category: "私立",
@@ -662,6 +712,7 @@ festivals = [
   },
   {
     university_name: "専修大学 生田キャンパス",
+    university_kana: "せんしゅうだいがく いくたきゃんぱす",
     title: "鳳祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -677,6 +728,7 @@ festivals = [
   # ==================== 四工大・理工系（私立） ====================
   {
     university_name: "芝浦工業大学 豊洲キャンパス",
+    university_kana: "しばうらこうぎょうだいがく とよすきゃんぱす",
     title: "芝浦祭",
     prefecture: "東京都",
     category: "私立",
@@ -690,6 +742,7 @@ festivals = [
   },
   {
     university_name: "芝浦工業大学 大宮キャンパス",
+    university_kana: "しばうらこうぎょうだいがく おおみやきゃんぱす",
     title: "大宮祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -703,6 +756,7 @@ festivals = [
   },
   {
     university_name: "東京都市大学 世田谷キャンパス",
+    university_kana: "とうきょうとしだいがく せたがやきゃんぱす",
     title: "世田谷祭",
     prefecture: "東京都",
     category: "私立",
@@ -716,6 +770,7 @@ festivals = [
   },
   {
     university_name: "東京電機大学 東京千住キャンパス",
+    university_kana: "とうきょうでんきだいがく とうきょうせんじゅきゃんぱす",
     title: "旭祭",
     prefecture: "東京都",
     category: "私立",
@@ -729,6 +784,7 @@ festivals = [
   },
   {
     university_name: "東京電機大学 埼玉鳩山キャンパス",
+    university_kana: "とうきょうでんきだいがく さいたまはとやまきゃんぱす",
     title: "鳩山祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -742,6 +798,7 @@ festivals = [
   },
   {
     university_name: "工学院大学 八王子キャンパス",
+    university_kana: "こうがくいんだいがく はちおうじきゃんぱす",
     title: "八王子祭",
     prefecture: "東京都",
     category: "私立",
@@ -755,6 +812,7 @@ festivals = [
   },
   {
     university_name: "工学院大学 新宿キャンパス",
+    university_kana: "こうがくいんだいがく しんじゅくきゃんぱす",
     title: "新宿祭",
     prefecture: "東京都",
     category: "私立",
@@ -768,6 +826,7 @@ festivals = [
   },
   {
     university_name: "東京工科大学 八王子キャンパス",
+    university_kana: "とうきょうこうかだいがく はちおうじきゃんぱす",
     title: "紅華祭",
     prefecture: "東京都",
     category: "私立",
@@ -781,6 +840,7 @@ festivals = [
   },
   {
     university_name: "神奈川工科大学",
+    university_kana: "かながわこうかだいがく",
     title: "幾徳祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -794,6 +854,7 @@ festivals = [
   },
   {
     university_name: "日本工業大学",
+    university_kana: "にっぽんこうぎょうだいがく",
     title: "若杉祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -809,6 +870,7 @@ festivals = [
   # ==================== 大東亜帝国・関東の主要総合大（私立） ====================
   {
     university_name: "大東文化大学 板橋キャンパス",
+    university_kana: "だいとうぶんかだいがく いたばしきゃんぱす",
     title: "大東祭（板橋）",
     prefecture: "東京都",
     category: "私立",
@@ -822,6 +884,7 @@ festivals = [
   },
   {
     university_name: "大東文化大学 東松山キャンパス",
+    university_kana: "だいとうぶんかだいがく ひがしまつやまきゃんぱす",
     title: "大東祭（東松山）",
     prefecture: "埼玉県",
     category: "私立",
@@ -835,6 +898,7 @@ festivals = [
   },
   {
     university_name: "東海大学 湘南キャンパス",
+    university_kana: "とうかいだいがく しょうなんきゃんぱす",
     title: "建学祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -848,6 +912,7 @@ festivals = [
   },
   {
     university_name: "亜細亜大学",
+    university_kana: "あじあだいがく",
     title: "アジア祭",
     prefecture: "東京都",
     category: "私立",
@@ -861,6 +926,7 @@ festivals = [
   },
   {
     university_name: "帝京大学 八王子キャンパス",
+    university_kana: "ていきょうだいがく はちおうじきゃんぱす",
     title: "青舎祭",
     prefecture: "東京都",
     category: "私立",
@@ -874,6 +940,7 @@ festivals = [
   },
   {
     university_name: "国士舘大学 世田谷キャンパス",
+    university_kana: "こくしかんだいがく せたがやきゃんぱす",
     title: "楓門祭",
     prefecture: "東京都",
     category: "私立",
@@ -887,6 +954,7 @@ festivals = [
   },
   {
     university_name: "神奈川大学 横浜キャンパス",
+    university_kana: "かながわだいがく よこはまきゃんぱす",
     title: "神大フェスタ",
     prefecture: "神奈川県",
     category: "私立",
@@ -900,6 +968,7 @@ festivals = [
   },
   {
     university_name: "関東学院大学 横浜・金沢八景キャンパス",
+    university_kana: "かんとうがくいんだいがく よこはま かなざわはっけいきゃんぱす",
     title: "平潟祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -913,6 +982,7 @@ festivals = [
   },
   {
     university_name: "文教大学 越谷キャンパス",
+    university_kana: "ぶんきょうだいがく こしがやきゃんぱす",
     title: "藍蓼祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -926,6 +996,7 @@ festivals = [
   },
   {
     university_name: "東京国際大学 池袋キャンパス",
+    university_kana: "とうきょうこくさいだいがく いけぶくろきゃんぱす",
     title: "インターナショナルフェスティバル",
     prefecture: "東京都",
     category: "私立",
@@ -939,6 +1010,7 @@ festivals = [
   },
   {
     university_name: "東京経済大学 国分寺キャンパス",
+    university_kana: "とうきょうけいざいだいがく こくぶんじきゃんぱす",
     title: "葵祭",
     prefecture: "東京都",
     category: "私立",
@@ -952,6 +1024,7 @@ festivals = [
   },
   {
     university_name: "武蔵野大学 有明キャンパス",
+    university_kana: "むさしのだいがく ありあけきゃんぱす",
     title: "黎明祭",
     prefecture: "東京都",
     category: "私立",
@@ -965,6 +1038,7 @@ festivals = [
   },
   {
     university_name: "玉川大学",
+    university_kana: "たまがわだいがく",
     title: "コスモス祭",
     prefecture: "東京都",
     category: "私立",
@@ -978,6 +1052,7 @@ festivals = [
   },
   {
     university_name: "桜美林大学 町田キャンパス",
+    university_kana: "おうびりんだいがく まちだきゃんぱす",
     title: "大学祭",
     prefecture: "東京都",
     category: "私立",
@@ -991,6 +1066,7 @@ festivals = [
   },
   {
     university_name: "城西大学 埼玉坂戸キャンパス",
+    university_kana: "じょうさいだいがく さいたまさかどきゃんぱす",
     title: "高麗祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1004,6 +1080,7 @@ festivals = [
   },
   {
     university_name: "駿河台大学",
+    university_kana: "するがだいだいがく",
     title: "駿輝祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1017,6 +1094,7 @@ festivals = [
   },
   {
     university_name: "立正大学 品川キャンパス",
+    university_kana: "りっしょうだいがく しながわきゃんぱす",
     title: "橘花祭",
     prefecture: "東京都",
     category: "私立",
@@ -1030,6 +1108,7 @@ festivals = [
   },
   {
     university_name: "立正大学 熊谷キャンパス",
+    university_kana: "りっしょうだいがく くまがやきゃんぱす",
     title: "星霜祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1043,6 +1122,7 @@ festivals = [
   },
   {
     university_name: "目白大学 新宿キャンパス",
+    university_kana: "めじろだいがく しんじゅくきゃんぱす",
     title: "桐和祭",
     prefecture: "東京都",
     category: "私立",
@@ -1058,6 +1138,7 @@ festivals = [
   # ==================== 主要女子大（私立） ====================
   {
     university_name: "津田塾大学 小平キャンパス",
+    university_kana: "つだじゅくだいがく こだいらきゃんぱす",
     title: "津田塾祭",
     prefecture: "東京都",
     category: "私立",
@@ -1071,6 +1152,7 @@ festivals = [
   },
   {
     university_name: "東京女子大学",
+    university_kana: "とうきょうじょしだいがく",
     title: "VERA祭",
     prefecture: "東京都",
     category: "私立",
@@ -1084,6 +1166,7 @@ festivals = [
   },
   {
     university_name: "日本女子大学 目白キャンパス",
+    university_kana: "にほんじょしだいがく めじろきゃんぱす",
     title: "目白祭",
     prefecture: "東京都",
     category: "私立",
@@ -1097,6 +1180,7 @@ festivals = [
   },
   {
     university_name: "昭和女子大学",
+    university_kana: "しょうわじょしだいがく",
     title: "秋桜祭",
     prefecture: "東京都",
     category: "私立",
@@ -1110,6 +1194,7 @@ festivals = [
   },
   {
     university_name: "フェリス女学院大学 緑園キャンパス",
+    university_kana: "ふぇりすじょがくいんだいがく りょくえんきゃんぱす",
     title: "Ferris Festival",
     prefecture: "神奈川県",
     category: "私立",
@@ -1124,6 +1209,7 @@ festivals = [
   # ==================== 第2弾：その他の主要4年制私立大（東京・埼玉・神奈川） ====================
   {
     university_name: "国際基督教大学（ICU）",
+    university_kana: "こくさいきりすときょうだいがく",
     title: "ICU祭",
     prefecture: "東京都",
     category: "私立",
@@ -1137,6 +1223,7 @@ festivals = [
   },
   {
     university_name: "東京農業大学 世田谷キャンパス",
+    university_kana: "とうきょうのうぎょうだいがく せたがやきゃんぱす",
     title: "収穫祭（世田谷キャンパス）",
     prefecture: "東京都",
     category: "私立",
@@ -1150,6 +1237,7 @@ festivals = [
   },
   {
     university_name: "東京農業大学 厚木キャンパス",
+    university_kana: "とうきょうのうぎょうだいがく あつぎきゃんぱす",
     title: "収穫祭（厚木キャンパス）",
     prefecture: "神奈川県",
     category: "私立",
@@ -1163,6 +1251,7 @@ festivals = [
   },
   {
     university_name: "拓殖大学 文京キャンパス",
+    university_kana: "たくしょくだいがく ぶんきょうきゃんぱす",
     title: "紅陵祭",
     prefecture: "東京都",
     category: "私立",
@@ -1176,6 +1265,7 @@ festivals = [
   },
   {
     university_name: "産業能率大学 自由が丘キャンパス",
+    university_kana: "さんぎょうのうりつだいがく じゆうがおかきゃんぱす",
     title: "自由が丘産能祭",
     prefecture: "東京都",
     category: "私立",
@@ -1189,6 +1279,7 @@ festivals = [
   },
   {
     university_name: "産業能率大学 湘南キャンパス",
+    university_kana: "さんぎょうのうりつだいがく しょうなんきゃんぱす",
     title: "瑞木祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -1202,6 +1293,7 @@ festivals = [
   },
   {
     university_name: "和光大学",
+    university_kana: "わこうだいがく",
     title: "異煌祭",
     prefecture: "東京都",
     category: "私立",
@@ -1215,6 +1307,7 @@ festivals = [
   },
   {
     university_name: "帝京平成大学 中野キャンパス",
+    university_kana: "ていきょうへいせいだいがく なかのきゃんぱす",
     title: "四季祭",
     prefecture: "東京都",
     category: "私立",
@@ -1228,6 +1321,7 @@ festivals = [
   },
   {
     university_name: "帝京平成大学 池袋キャンパス",
+    university_kana: "ていきょうへいせいだいがく いけぶくろきゃんぱす",
     title: "梟祭",
     prefecture: "東京都",
     category: "私立",
@@ -1241,6 +1335,7 @@ festivals = [
   },
   {
     university_name: "実践女子大学 日野キャンパス",
+    university_kana: "じっせんじょしだいがく ひのきゃんぱす",
     title: "常磐祭（日野キャンパス）",
     prefecture: "東京都",
     category: "私立",
@@ -1254,6 +1349,7 @@ festivals = [
   },
   {
     university_name: "東京家政学院大学 町田キャンパス",
+    university_kana: "とうきょうかせいがくいんだいがく まちだきゃんぱす",
     title: "KVA祭",
     prefecture: "東京都",
     category: "私立",
@@ -1267,6 +1363,7 @@ festivals = [
   },
   {
     university_name: "清泉女子大学",
+    university_kana: "せいせんじょしだいがく",
     title: "清泉祭",
     prefecture: "東京都",
     category: "私立",
@@ -1280,6 +1377,7 @@ festivals = [
   },
   {
     university_name: "東洋学園大学 本郷キャンパス",
+    university_kana: "とうようがくえんだいがく ほんごうきゃんぱす",
     title: "フェニックス祭",
     prefecture: "東京都",
     category: "私立",
@@ -1293,6 +1391,7 @@ festivals = [
   },
   {
     university_name: "デジタルハリウッド大学",
+    university_kana: "でじたるはりうっどだいがく",
     title: "DHU学園祭",
     prefecture: "東京都",
     category: "私立",
@@ -1306,6 +1405,7 @@ festivals = [
   },
   {
     university_name: "日本文化大学",
+    university_kana: "にほんぶんかだいがく",
     title: "柏樹祭",
     prefecture: "東京都",
     category: "私立",
@@ -1319,6 +1419,7 @@ festivals = [
   },
   {
     university_name: "文教大学 東京あだちキャンパス",
+    university_kana: "ぶんきょうだいがく とうきょうあだちきゃんぱす",
     title: "華叉祭",
     prefecture: "東京都",
     category: "私立",
@@ -1332,6 +1433,7 @@ festivals = [
   },
   {
     university_name: "東京聖栄大学",
+    university_kana: "とうきょうせいえいだいがく",
     title: "聖栄葛飾祭",
     prefecture: "東京都",
     category: "私立",
@@ -1345,6 +1447,7 @@ festivals = [
   },
   {
     university_name: "平成国際大学",
+    university_kana: "へいせいこくさいだいがく",
     title: "H.I.U.FESTA",
     prefecture: "埼玉県",
     category: "私立",
@@ -1358,6 +1461,7 @@ festivals = [
   },
   {
     university_name: "共栄大学",
+    university_kana: "きょうえいだいがく",
     title: "樹麗祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1371,6 +1475,7 @@ festivals = [
   },
   {
     university_name: "聖学院大学",
+    university_kana: "せいがくいんだいがく",
     title: "ヴェリタス祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1384,6 +1489,7 @@ festivals = [
   },
   {
     university_name: "尚美学園大学",
+    university_kana: "しょうびがくえんだいがく",
     title: "尚美祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1397,6 +1503,7 @@ festivals = [
   },
   {
     university_name: "文京学院大学 ふじみ野キャンパス",
+    university_kana: "ぶんきょうがくいんだいがく ふじみのきゃんぱす",
     title: "あやめ祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1410,6 +1517,7 @@ festivals = [
   },
   {
     university_name: "跡見学園女子大学 新座キャンパス",
+    university_kana: "あとみがくえんじょしだいがく にいざきゃんぱす",
     title: "紫祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1423,6 +1531,7 @@ festivals = [
   },
   {
     university_name: "十文字学園女子大学",
+    university_kana: "じゅうもんじがくえんじょしだいがく",
     title: "桐華祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1436,6 +1545,7 @@ festivals = [
   },
   {
     university_name: "埼玉学園大学",
+    university_kana: "さいたまがくえんだいがく",
     title: "埼学祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1449,6 +1559,7 @@ festivals = [
   },
   {
     university_name: "ものつくり大学",
+    university_kana: "ものつくりだいがく",
     title: "碧蓮祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1462,6 +1573,7 @@ festivals = [
   },
   {
     university_name: "埼玉工業大学",
+    university_kana: "さいたまこうぎょうだいがく",
     title: "秋桜祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1475,6 +1587,7 @@ festivals = [
   },
   {
     university_name: "浦和大学",
+    university_kana: "うらわだいがく",
     title: "しらさぎ祭",
     prefecture: "埼玉県",
     category: "私立",
@@ -1488,6 +1601,7 @@ festivals = [
   },
   {
     university_name: "西武文理大学",
+    university_kana: "せいぶぶんりだいがく",
     title: "HOSPIVAL",
     prefecture: "埼玉県",
     category: "私立",
@@ -1501,6 +1615,7 @@ festivals = [
   },
   {
     university_name: "田園調布学園大学",
+    university_kana: "でんえんちょうふがくえんだいがく",
     title: "DCU祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -1514,6 +1629,7 @@ festivals = [
   },
   {
     university_name: "多摩大学 グローバルスタディーズ学部",
+    university_kana: "たまだいがく ぐろーばるすたでぃーずがくぶ",
     title: "SGS Festa",
     prefecture: "神奈川県",
     category: "私立",
@@ -1527,6 +1643,7 @@ festivals = [
   },
   {
     university_name: "鎌倉女子大学",
+    university_kana: "かまくらじょしだいがく",
     title: "みどり祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -1541,6 +1658,7 @@ festivals = [
   # ==================== 第3弾：芸術・美大・音大・体育系 ====================
   {
     university_name: "東京藝術大学 上野キャンパス",
+    university_kana: "とうきょうげいじゅつだいがく うえのきゃんぱす",
     title: "藝祭",
     prefecture: "東京都",
     category: "国公立",
@@ -1554,6 +1672,7 @@ festivals = [
   },
   {
     university_name: "多摩美術大学 八王子キャンパス",
+    university_kana: "たまびじゅつだいがく はちおうじきゃんぱす",
     title: "芸術祭（八王子）",
     prefecture: "東京都",
     category: "私立",
@@ -1567,6 +1686,7 @@ festivals = [
   },
   {
     university_name: "武蔵野美術大学 鷹の台キャンパス",
+    university_kana: "むさしのびじゅつだいがく たかのだいきゃんぱす",
     title: "芸術祭（ムサビ）",
     prefecture: "東京都",
     category: "私立",
@@ -1580,6 +1700,7 @@ festivals = [
   },
   {
     university_name: "東京造形大学",
+    university_kana: "とうきょうぞうけいだいがく",
     title: "CS祭",
     prefecture: "東京都",
     category: "私立",
@@ -1593,6 +1714,7 @@ festivals = [
   },
   {
     university_name: "女子美術大学 相模原キャンパス",
+    university_kana: "じょしびじゅつだいがく さがみはらきゃんぱす",
     title: "女子美祭（相模原）",
     prefecture: "神奈川県",
     category: "私立",
@@ -1606,6 +1728,7 @@ festivals = [
   },
   {
     university_name: "国立音楽大学",
+    university_kana: "くにたちおんがくだいがく",
     title: "芸術祭（国立音大）",
     prefecture: "東京都",
     category: "私立",
@@ -1619,6 +1742,7 @@ festivals = [
   },
   {
     university_name: "東京音楽大学 池袋キャンパス",
+    university_kana: "とうきょうおんがくだいがく いけぶくろきゃんぱす",
     title: "芸術祭（東京音大）",
     prefecture: "東京都",
     category: "私立",
@@ -1632,6 +1756,7 @@ festivals = [
   },
   {
     university_name: "昭和音楽大学 南校舎",
+    university_kana: "しょうわおんがくだいがく みなみこうしゃ",
     title: "昭和音大祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -1645,6 +1770,7 @@ festivals = [
   },
   {
     university_name: "洗足学園音楽大学",
+    university_kana: "せんぞくがくえんおんがくだいがく",
     title: "洗足学園フェスティバル",
     prefecture: "神奈川県",
     category: "私立",
@@ -1658,6 +1784,7 @@ festivals = [
   },
   {
     university_name: "日本体育大学 東京・世田谷キャンパス",
+    university_kana: "にっぽんたいいくだいがく とうきょう せたがやきゃんぱす",
     title: "日体フェスティバル",
     prefecture: "東京都",
     category: "私立",
@@ -1671,6 +1798,7 @@ festivals = [
   },
   {
     university_name: "東京女子体育大学",
+    university_kana: "とうきょうじょしたいいくだいがく",
     title: "藤園祭",
     prefecture: "東京都",
     category: "私立",
@@ -1686,6 +1814,7 @@ festivals = [
   # ==================== 厳選：大規模な医歯薬・獣医系（私立） ====================
   {
     university_name: "北里大学 相模原キャンパス",
+    university_kana: "きたさとだいがく さがみはらきゃんぱす",
     title: "北里祭",
     prefecture: "神奈川県",
     category: "私立",
@@ -1699,6 +1828,7 @@ festivals = [
   },
   {
     university_name: "東京薬科大学",
+    university_kana: "とうきょうやっかだいがく",
     title: "東薬祭",
     prefecture: "東京都",
     category: "私立",
@@ -1712,6 +1842,7 @@ festivals = [
   },
   {
     university_name: "星薬科大学",
+    university_kana: "ほしやっかだいがく",
     title: "星薬祭",
     prefecture: "東京都",
     category: "私立",
@@ -1725,6 +1856,7 @@ festivals = [
   },
   {
     university_name: "日本獣医生命科学大学",
+    university_kana: "にほんじゅういせいめいかがくだいがく",
     title: "日獣祭",
     prefecture: "東京都",
     category: "私立",

@@ -140,11 +140,13 @@
     <!-- ビュー①：カード一覧（3カラムグリッド） -->
     <div class="festival-grid" data-festival-search-target="listView">
       <% @blogs.each do |blog| %>
+        <% @blogs.each do |blog| %>
         <article
           class="festival-card"
           data-festival-search-target="card"
           data-id="<%= blog.id %>"
           data-university="<%= blog.university_name %>"
+          data-university-kana="<%= blog.university_kana.presence || blog.university_name %>"
           data-title="<%= blog.title %>"
           data-prefecture="<%= blog.prefecture %>"
           data-month="<%= blog.start_time&.month %>"

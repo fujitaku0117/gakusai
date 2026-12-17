@@ -98,7 +98,9 @@ export default class extends Controller {
         const dateB = Number(b.dataset.date) || Number.MAX_SAFE_INTEGER
         return dateA - dateB
       } else if (sortBy === "univ_asc") {
-        return (a.dataset.university || "").localeCompare(b.dataset.university || "", "ja")
+        const kanaA = a.dataset.universityKana || a.dataset.university || ""
+        const kanaB = b.dataset.universityKana || b.dataset.university || ""
+        return kanaA.localeCompare(kanaB, "ja")
       }
       return 0
     })
