@@ -1,0 +1,739 @@
+:root {
+  --bg-page: #F8FAFC;
+  --bg-white: #FFFFFF;
+  --bg-warm: #F5F1EA;
+  --accent-teal: #0D9488;
+  --accent-teal-hover: #0F766E;
+  --text-main: #0F172A;
+  --text-body: #334155;
+  --text-muted: #64748B;
+  --border-light: #E2E8F0;
+  --border-warm: #E7E0D5;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+
+/* ヘッダー */
+.site-header {
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.header-inner {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 18px 24px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.site-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.site-subcopy {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.fav-header-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-teal);
+  cursor: pointer;
+}
+
+.fav-count {
+  color: var(--text-main);
+  margin-left: 4px;
+}
+
+.header-lead-bar {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 4px 24px 16px;
+}
+
+.header-lead-text {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+/* メインコンテナ */
+.main-container {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 28px 24px 80px;
+}
+
+/* 検索バー */
+.search-bar-box {
+  background: var(--bg-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 14px;
+  padding: 10px 12px 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.search-segment {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.keyword-segment {
+  flex: 1.4;
+}
+
+.seg-icon {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.seg-input,
+.seg-select {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--text-main);
+  outline: none;
+}
+
+.seg-select {
+  cursor: pointer;
+}
+
+.seg-divider {
+  width: 1px;
+  height: 28px;
+  background-color: var(--border-light);
+}
+
+.search-submit-btn {
+  background-color: var(--accent-teal);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s;
+}
+
+.search-submit-btn:hover {
+  background-color: var(--accent-teal-hover);
+}
+
+/* 気になる条件ピル */
+.filter-pills-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.filter-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+
+.filter-pill {
+  background: var(--bg-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 9999px;
+  padding: 6px 16px;
+  font-size: 12px;
+  color: var(--text-body);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filter-pill.is-active {
+  background-color: #E6EFE6;
+  border-color: #B7D1B7;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* 結果ヘッダー ＋ 表示切替ボタン ＋ 並び替え */
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 18px;
+}
+
+.results-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.accent-num {
+  color: var(--accent-teal);
+  margin: 0 2px;
+}
+
+.results-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.view-toggle-group {
+  display: inline-flex;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 3px;
+  gap: 4px;
+}
+
+.view-toggle-btn {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.view-toggle-btn.is-active {
+  background-color: var(--accent-teal);
+  color: #FFFFFF;
+}
+
+.sort-select-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sort-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.sort-select {
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-body);
+  cursor: pointer;
+  outline: none;
+  padding: 4px 2px;
+}
+
+.sort-select:hover {
+  color: var(--accent-teal);
+}
+
+/* カードグリッド（PC3列・高さ揃え） */
+.festival-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch; /* 横並びのカードの高さを強制的に揃える */
+}
+
+.festival-grid.is-hidden {
+  display: none;
+}
+
+.festival-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 14px;
+  padding: 18px 20px;
+  min-height: 184px; /* カード全体の高さを統一 */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.festival-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.festival-card.is-hidden {
+  display: none;
+}
+
+/* 1段目：日付バッジとハートの水平ラインを完全に一致させる */
+.card-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 28px;
+  margin-bottom: 12px;
+}
+
+.card-date-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  background-color: #FBF8F3;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-body);
+}
+
+.card-fav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  color: #78716C;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.1s, color 0.15s;
+}
+
+.card-fav-btn:hover {
+  transform: scale(1.1);
+}
+
+.card-fav-btn.is-liked {
+  color: #E11D48;
+}
+
+/* 2段目〜3段目：リンクエリア */
+.card-body-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* 大学名（長いキャンパス名でも1行に収めて高さを固定） */
+.card-univ-name {
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 文化祭名（1行でも2行でも同じ高さの枠を確保して下の行を揃える） */
+.card-fest-title {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-main);
+  min-height: 2.7em; /* 2行分の高さを常に確保（1行のときは下側が余白になる） */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 4段目：アクセス情報と右矢印をカード最下部に固定 */
+.card-bottom-row {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-location {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-arrow {
+  flex-shrink: 0;
+  color: #9A3412;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+}
+/* カレンダービュー（ここが抜けていました） */
+.calendar-wrapper {
+  background: var(--bg-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.calendar-wrapper.is-hidden {
+  display: none;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.simple-calendar .calendar-heading a {
+  color: var(--accent-teal);
+  text-decoration: none;
+  font-size: 13px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+}
+
+.simple-calendar table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.simple-calendar th {
+  background-color: #F8FAFC;
+  color: var(--text-muted);
+  font-size: 12px;
+  padding: 10px;
+  border: 1px solid var(--border-light);
+}
+
+.simple-calendar td {
+  border: 1px solid var(--border-light);
+  padding: 8px;
+  vertical-align: top;
+  height: 96px;
+  width: 14.28%;
+}
+
+.cal-day-num {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-body);
+  margin-bottom: 4px;
+}
+
+.cal-event-item a {
+  display: block;
+  margin-top: 4px;
+  padding: 3px 6px;
+  background: #CCFBF1;
+  color: #0F766E;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cal-event-item a:hover {
+  background: #99F6E4;
+}
+
+/* フッター */
+.site-footer {
+  background-color: var(--bg-warm);
+  border-top: 1px solid var(--border-warm);
+  padding: 28px 24px;
+}
+
+.footer-inner {
+  max-width: 1248px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  font-weight: 700;
+  color: #57534E;
+}
+
+.footer-link {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 1023px) {
+  .festival-grid { grid-template-columns: repeat(2, 1fr); }
+  .search-bar-box { flex-direction: column; align-items: stretch; }
+  .seg-divider { display: none; }
+}
+
+@media (max-width: 640px) {
+  .festival-grid { grid-template-columns: 1fr; }
+}
+
+/* 新規登録・編集フォーム画面 */
+.form-page-wrapper {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+}
+
+.form-main-container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 28px 24px 80px;
+}
+
+.form-back-nav {
+  margin-bottom: 20px;
+}
+
+.back-link {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--accent-teal);
+}
+
+.form-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.form-title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.form-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.festival-form-box {
+  background: var(--bg-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 14px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-label {
+  width: 140px;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-body);
+}
+
+.form-input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-main);
+  background-color: #FFFFFF;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-input:focus {
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+.form-actions {
+  margin-top: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-submit-btn {
+  background-color: var(--accent-teal);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.form-submit-btn:hover {
+  background-color: var(--accent-teal-hover);
+}
+
+.form-cancel-btn {
+  padding: 11px 20px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: var(--text-body);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.form-cancel-btn:hover {
+  background: #F8FAFC;
+}
+
+/* スマホ幅ではラベルと入力欄を縦積みにする */
+@media (max-width: 640px) {
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .form-label {
+    width: auto;
+  }
+}
+/* 詳細ページの Leaflet マップ */
+#detail-festival-map {
+  width: 100%;
+  height: 280px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  background-color: #E2E8F0;
+}
+/* ===== ヘッダーのお気に入り絞り込みボタン ===== */
+.fav-header-btn {
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.fav-header-btn:hover {
+  border-color: #0D9488;
+  color: #0D9488;
+}
+
+/* お気に入り絞り込み中（ONの状態） */
+.fav-header-btn.is-active {
+  background-color: #0D9488;
+  border-color: #0D9488;
+  color: #FFFFFF;
+}
+
+.fav-header-btn.is-active .fav-count {
+  color: #FFFFFF;
+}
+
+/* ===== 0件のときの案内メッセージ ===== */
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  color: #64748B;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 非表示用 */
+.is-hidden {
+  display: none !important;
+}
+.detail-map-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.google-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  border: 1.5px solid #0D9488;
+  background-color: #FFFFFF;
+  color: #0D9488;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.google-map-btn:hover {
+  background-color: #0D9488;
+  color: #FFFFFF;
+}

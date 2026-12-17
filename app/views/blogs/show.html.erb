@@ -1,22 +1,129 @@
-<h1>予定詳細</h1>
+<div class="detail-page-wrapper">
+  <!-- ヘッダー（トップページと共通） -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <%= link_to "首都圏大学祭一覧", root_path, class: "site-logo" %>
+        <span class="site-subcopy">埼玉・東京・神奈川の大学祭一覧サイト</span>
+      </div>
+      <div class="header-right">
+        <%= link_to root_path, class: "fav-header-btn", style: "text-decoration: none;" do %>
+          <span class="heart-icon">♡</span>
+          <span>お気に入り一覧</span>
+        <% end %>
+      </div>
+    </div>
+    <div class="header-lead-bar">
+      <p class="header-lead-text">埼玉・東京・神奈川の大学祭の日程・アクセス・公式SNSをまとめたディレクトリです</p>
+    </div>
+  </header>
 
-<p>
-  <strong>タイトル：</strong>
-  <%= @blog.title %>
-</p>
+  <!-- メインエリア -->
+  <main class="detail-main-container">
+    <!-- 戻りリンク（左端配置） -->
+    <nav class="detail-back-nav">
+      <%= link_to "← トップページに戻る", blogs_path, class: "detail-back-link" %>
+      <span class="detail-nav-sep">|</span>
+      <%= link_to "← カレンダーに戻る", blogs_path(view: "calendar"), class: "detail-back-link" %>
+    </nav>
 
-<p>
-  <strong>日時：</strong>
-  <%= @blog.start_time.strftime("%Y-%m-%d %H:%M") %>
-</p>
+    <!-- 中央640pxのコンテンツ本体 -->
+    <article class="detail-content-box">
+      <!-- 都道府県（色分け） -->
+      <% pref_class = case @blog.prefecture
+                      when "東京都" then "pref-tokyo"
+                      when "埼玉県" then "pref-saitama"
+                      when "神奈川県" then "pref-kanagawa"
+                      else "pref-default"
+                      end %>
+      <p class="detail-prefecture <%= pref_class %>"><%= @blog.prefecture %></p>
 
-<p>
-  <strong>内容：</strong>
-  <%= @blog.content %>
-</p>
+      <!-- 大学名・大学祭名 -->
+      <p class="detail-univ-name"><%= @blog.university_name %></p>
+      <h1 class="detail-fest-title"><%= @blog.title %></h1>
 
-<%= link_to "編集", edit_blog_path(@blog) %>
-<%= link_to "カレンダーに戻る", blogs_path %>
+      <hr class="detail-divider">
 
-<%= button_to "削除", blog_path(@blog), method: :delete,
-    data: { turbo_confirm: "本当に削除しますか？" } %>
+      <!-- 基本情報リスト（開催日時・アクセス） -->
+      <dl class="detail-info-list">
+        <div class="detail-info-row">
+          <dt class="detail-info-label">開催日時</dt>
+          <dd class="detail-info-value detail-date-value">
+            <% if @blog.start_time.present? %>
+              <% wdays = %w[日 月 火 水 木 金 土] %>
+              <%= @blog.start_time.strftime("%Y年%-m月%-d日") %>(<%= wdays[@blog.start_time.wday] %>)
+              <%= @blog.start_time.strftime("%H:%M〜") unless @blog.start_time.hour == 0 && @blog.start_time.min == 0 %>
+            <% else %>
+              日程未定
+            <% end %>
+          </dd>
+        </div>
+
+        <div class="detail-info-row">
+          <dt class="detail-info-label">アクセス</dt>
+          <dd class="detail-info-value"><%= @blog.access.presence || "未登録" %></dd>
+        </div>
+      </dl>
+
+      <!-- Leaflet マップ（緯度・経度が登録されている場合に表示） -->
+      <% if @blog.latitude.present? && @blog.longitude.present? %>
+        <div class="detail-map-section">
+          <div class="detail-map-header">
+            <span class="detail-info-label">マップ</span>
+            <%= link_to "Google マップで開く ↗",
+              "https://www.google.com/maps/search/?api=1&query=#{@blog.latitude},#{@blog.longitude}",
+              target: "_blank",
+              rel: "noopener noreferrer",
+              class: "google-map-btn" %>
+          </div>
+          <div
+            id="detail-festival-map"
+            data-controller="index-map"
+            data-index-map-markers-value="<%= [
+              {
+                id: @blog.id,
+                name: @blog.title,
+                latitude: @blog.latitude,
+                longitude: @blog.longitude
+              }
+            ].to_json %>"
+          ></div>
+        </div>
+      <% end %>
+
+      <hr class="detail-divider">
+
+      <!-- 公式情報・SNSリンク -->
+      <section class="detail-sns-section">
+        <h2 class="detail-sns-heading">公式情報・SNSリンク</h2>
+
+        <div class="detail-sns-buttons">
+          <% if @blog.hp_url.present? %>
+            <%= link_to "公式HP ↗", @blog.hp_url, target: "_blank", rel: "noopener", class: "sns-btn sns-btn-primary" %>
+          <% else %>
+            <span class="sns-btn sns-btn-disabled">公式HP（未登録）</span>
+          <% end %>
+
+          <% if @blog.x_url.present? %>
+            <%= link_to "公式X ↗", @blog.x_url, target: "_blank", rel: "noopener", class: "sns-btn sns-btn-secondary" %>
+          <% else %>
+            <span class="sns-btn sns-btn-disabled">公式X（未登録）</span>
+          <% end %>
+
+          <% if @blog.instagram_url.present? %>
+            <%= link_to "Instagram ↗", @blog.instagram_url, target: "_blank", rel: "noopener", class: "sns-btn sns-btn-secondary" %>
+          <% else %>
+            <span class="sns-btn sns-btn-disabled">Instagram（未登録）</span>
+          <% end %>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- フッター（一般閲覧用のみ） -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-logo">首都圏大学祭一覧</span>
+    </div>
+  </footer>
+</div>

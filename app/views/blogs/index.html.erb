@@ -1,48 +1,206 @@
-<h1>カレンダー</h1>
-
-<%= link_to "予定を追加", new_blog_path %>
-
-<%= month_calendar events: @blogs do |date, blogs| %>
-  <%= date.day %>
-
-  <% blogs.each do |blog| %>
-    <div>
-      <%= link_to blog.title, blog_path(blog) %>
+<div class="portal-wrapper" data-controller="festival-search">
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <%= link_to "首都圏大学祭一覧", root_path, class: "site-logo" %>
+        <span class="site-subcopy">埼玉・東京・神奈川の大学祭一覧サイト</span>
+      </div>
+      <div class="header-right">
+        <button
+          type="button"
+          class="fav-header-btn"
+          data-festival-search-target="favHeaderBtn"
+          data-action="click->festival-search#toggleFavoriteFilter"
+          aria-pressed="false"
+        >
+          <span class="heart-icon" data-festival-search-target="favHeaderIcon">♡</span>
+          <span>お気に入り</span>
+          <span class="fav-count" data-festival-search-target="favCount">0</span>
+        </button>
+      </div>
     </div>
-  <% end %>
-<% end %>
+    <div class="header-lead-bar">
+      <p class="header-lead-text">埼玉・東京・神奈川の大学祭の日程・アクセス・公式SNSをまとめたディレクトリです</p>
+    </div>
+  </header>
 
-<div data-controller="search">
+  <!-- メインコンテンツ -->
+  <main class="main-container">
+    <!-- 検索バー（キーワード ＋ エリア ＋ 開催月） -->
+    <div class="search-bar-box">
+      <!-- 1. キーワード検索 -->
+      <div class="search-segment keyword-segment">
+        <span class="seg-icon">🔍</span>
+        <input
+          type="text"
+          class="seg-input"
+          placeholder="学校名・文化祭名で探す"
+          data-festival-search-target="keyword"
+          data-action="input->festival-search#filter"
+        >
+      </div>
 
-  <h1>大学一覧</h1>
+      <div class="seg-divider"></div>
 
-  <!-- 検索フォーム -->
-  <input
-    type="text"
-    id="search"
-    placeholder="大学名を入力してください"
-    data-action="input->search#search"
-  >
+      <!-- 2. エリア選択 -->
+      <div class="search-segment select-segment">
+        <span class="seg-icon">📍</span>
+        <select
+          class="seg-select"
+          data-festival-search-target="prefecture"
+          data-action="change->festival-search#filter"
+        >
+          <option value="">エリア（すべて）</option>
+          <option value="東京都">東京都</option>
+          <option value="埼玉県">埼玉県</option>
+          <option value="神奈川県">神奈川県</option>
+        </select>
+      </div>
 
-  <!-- 検索対象 -->
-  <div class="item">
-    <h3>東京大学</h3>
-    <p>国立大学</p>
-  </div>
+      <div class="seg-divider"></div>
 
-  <div class="item">
-    <h3>早稲田大学</h3>
-    <p>私立大学</p>
-  </div>
+      <!-- 3. 開催月選択 -->
+      <div class="search-segment select-segment">
+        <span class="seg-icon">📅</span>
+        <select
+          class="seg-select"
+          data-festival-search-target="month"
+          data-action="change->festival-search#filter"
+        >
+          <option value="">開催月（すべて）</option>
+          <option value="5">5月</option>
+          <option value="6">6月</option>
+          <option value="9">9月</option>
+          <option value="10">10月</option>
+          <option value="11">11月</option>
+          <option value="12">12月</option>
+        </select>
+      </div>
 
-  <div class="item">
-    <h3>埼玉大学</h3>
-    <p>国立大学</p>
-  </div>
+      <!-- 検索ボタン -->
+      <button type="button" class="search-submit-btn" data-action="click->festival-search#filter">
+        <span>検索する</span>
+        <span>→</span>
+      </button>
+    </div>
 
-  <div class="item">
-    <h3>東洋大学</h3>
-    <p>私立大学</p>
-  </div>
+    <!-- 気になる条件（クイックフィルターピル） -->
+    <div class="filter-pills-row">
+      <span class="filter-label">気になる条件</span>
+      <button type="button" class="filter-pill is-active" data-pill-type="all" data-pill-val="" data-action="click->festival-search#selectPill">✓ すべて</button>
+      <button type="button" class="filter-pill" data-pill-type="pref" data-pill-val="東京都" data-action="click->festival-search#selectPill">東京都</button>
+      <button type="button" class="filter-pill" data-pill-type="pref" data-pill-val="埼玉県" data-action="click->festival-search#selectPill">埼玉県</button>
+      <button type="button" class="filter-pill" data-pill-type="pref" data-pill-val="神奈川県" data-action="click->festival-search#selectPill">神奈川県</button>
+      <button type="button" class="filter-pill" data-pill-type="month" data-pill-val="10" data-action="click->festival-search#selectPill">10月開催</button>
+      <button type="button" class="filter-pill" data-pill-type="month" data-pill-val="11" data-action="click->festival-search#selectPill">11月開催</button>
+      <button type="button" class="filter-pill" data-pill-type="month" data-pill-val="other" data-action="click->festival-search#selectPill">10・11月以外</button>
+      <button type="button" class="filter-pill" data-pill-type="category" data-pill-val="国公立" data-action="click->festival-search#selectPill">国公立</button>
+      <button type="button" class="filter-pill" data-pill-type="category" data-pill-val="私立" data-action="click->festival-search#selectPill">私立</button>
+    </div>
 
+    <!-- 検索結果ヘッダー ＋ リスト/カレンダー切替ボタン -->
+    <div class="results-header">
+      <h2 class="results-title">
+        <span data-festival-search-target="resultsHeading">該当する大学祭</span>(<span class="accent-num" data-festival-search-target="count"><%= @blogs.count %></span>件)
+      </h2>
+
+      <div class="results-controls">
+        <div class="view-toggle-group">
+          <button
+            type="button"
+            class="view-toggle-btn is-active"
+            data-festival-search-target="listBtn"
+            data-action="click->festival-search#showList"
+          >☰ リスト</button>
+          <button
+            type="button"
+            class="view-toggle-btn"
+            data-festival-search-target="calendarBtn"
+            data-action="click->festival-search#showCalendar"
+          >📅 カレンダーで見る</button>
+        </div>
+
+        <!-- 並び替えドロップダウン -->
+        <div class="sort-select-box">
+          <label for="sort-select" class="sort-label">並び替え：</label>
+          <select
+            id="sort-select"
+            class="sort-select"
+            data-festival-search-target="sort"
+            data-action="change->festival-search#sortCards"
+          >
+            <option value="date_asc">開催日が近い順</option>
+            <option value="univ_asc">大学名順（五十音）</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- ビュー①：カード一覧（3カラムグリッド） -->
+    <div class="festival-grid" data-festival-search-target="listView">
+      <% @blogs.each do |blog| %>
+        <article
+          class="festival-card"
+          data-festival-search-target="card"
+          data-id="<%= blog.id %>"
+          data-university="<%= blog.university_name %>"
+          data-title="<%= blog.title %>"
+          data-prefecture="<%= blog.prefecture %>"
+          data-month="<%= blog.start_time&.month %>"
+          data-category="<%= blog.category %>"
+        >
+          <div class="card-top-row">
+            <span class="card-date-badge">
+              <%= blog.start_time.present? ? blog.start_time.strftime("%m.%d") : "日程未定" %>
+            </span>
+            <button
+              type="button"
+              class="card-fav-btn"
+              data-id="<%= blog.id %>"
+              data-action="click->festival-search#toggleFavorite"
+              aria-label="お気に入りに追加"
+            >♡</button>
+          </div>
+
+          <%= link_to blog_path(blog), class: "card-body-link" do %>
+            <p class="card-univ-name"><%= blog.university_name %></p>
+            <h3 class="card-fest-title"><%= blog.title %></h3>
+
+            <div class="card-bottom-row">
+              <p class="card-location">
+                <span>📍</span>
+                <span><%= blog.prefecture %> <%= blog.access.to_s.truncate(18) %></span>
+              </p>
+              <span class="card-arrow">→</span>
+            </div>
+          <% end %>
+        </article>
+      <% end %>
+    </div>
+
+    <!-- 0件のときの案内メッセージ -->
+    <div class="empty-state is-hidden" data-festival-search-target="emptyState">
+      <p data-festival-search-target="emptyMessage">条件に一致する大学祭が見つかりませんでした。</p>
+    </div>
+
+    <!-- ビュー②：月間カレンダー表示（切替時に表示） -->
+    <div class="calendar-view-box is-hidden" data-festival-search-target="calendarView">
+      <%= month_calendar events: @blogs do |date, blogs| %>
+        <div class="cal-day-num"><%= date.day %></div>
+        <% blogs.each do |blog| %>
+          <div class="cal-event-item">
+            <%= link_to blog.title, blog_path(blog) %>
+          </div>
+        <% end %>
+      <% end %>
+    </div>
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-logo">首都圏大学祭一覧</span>
+    </div>
+  </footer>
 </div>

@@ -1,49 +1,86 @@
-<h1>予定を作成</h1>
+<div class="form-page-wrapper">
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <%= link_to "首都圏大学祭一覧", root_path, class: "site-logo" %>
+        <span class="site-subcopy">管理画面</span>
+      </div>
+    </div>
+  </header>
 
-<%= form_with model: @blog do |form| %>
+  <main class="form-main-container">
+    <!-- 戻りリンク -->
+    <div class="form-back-nav">
+      <%= link_to "← 一覧・カレンダーに戻る", blogs_path, class: "back-link" %>
+    </div>
 
-  <div>
-    <%= form.label :title, "タイトル" %>
-    <%= form.text_field :title %>
-  </div>
+    <!-- タイトル・サブテキスト -->
+    <div class="form-header">
+      <h1 class="form-title">学祭情報を新規登録</h1>
+      <p class="form-subtitle">カレンダーに反映される情報を入力します</p>
+    </div>
 
-  <div>
-    <%= form.label :start_time, "日時" %>
-    <%= form.datetime_local_field :start_time %>
-  </div>
+    <!-- 入力フォーム -->
+    <%= form_with model: @blog, class: "festival-form-box" do |form| %>
+      <div class="form-row">
+        <%= form.label :title, "学祭名：", class: "form-label" %>
+        <%= form.text_field :title, placeholder: "例：所沢キャンパス祭", class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :university_name, "大学名" %>
-    <%= form.text_field :university_name %>
-  </div>
+      <div class="form-row">
+        <%= form.label :university_name, "大学名：", class: "form-label" %>
+        <%= form.text_field :university_name, placeholder: "例：早稲田大学 所沢キャンパス", class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :prefecture, "都道府県" %>
-    <%= form.text_field :prefecture %>
-  </div>
+      <div class="form-row">
+        <%= form.label :start_time, "日時：", class: "form-label" %>
+        <%= form.datetime_local_field :start_time, class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :access, "アクセス" %>
-    <%= form.text_field :access %>
-  </div>
+      <div class="form-row">
+        <%= form.label :prefecture, "都道府県：", class: "form-label" %>
+        <%= form.select :prefecture, ["東京都", "埼玉県", "神奈川県"], { include_blank: "選択してください" }, class: "form-input form-select" %>
+      </div>
+      <div class="form-row">
+        <%= form.label :category, "区分：", class: "form-label" %>
+        <%= form.select :category, ["国公立", "私立"], { include_blank: "選択してください" }, class: "form-input form-select" %>
+      </div>
 
-  <div>
-    <%= form.label :x_url, "X URL" %>
-    <%= form.text_field :x_url %>
-  </div>
+      <div class="form-row">
+        <%= form.label :access, "アクセス：", class: "form-label" %>
+        <%= form.text_field :access, placeholder: "例：西武池袋線「小手指駅」よりバスで約15分", class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :instagram_url, "Instagram URL" %>
-    <%= form.text_field :instagram_url %>
-  </div>
+      <div class="form-row">
+        <%= form.label :latitude, "緯度：", class: "form-label" %>
+        <%= form.number_field :latitude, step: :any, placeholder: "例：35.7885", class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :hp_url, "HP URL" %>
-    <%= form.text_field :hp_url %>
-  </div>
+      <div class="form-row">
+        <%= form.label :longitude, "経度：", class: "form-label" %>
+        <%= form.number_field :longitude, step: :any, placeholder: "例：139.3991", class: "form-input" %>
+      </div>
 
-  <%= form.submit "作成する" %>
+      <div class="form-row">
+        <%= form.label :x_url, "X URL：", class: "form-label" %>
+        <%= form.url_field :x_url, placeholder: "https://x.com/...", class: "form-input" %>
+      </div>
 
-<% end %>
+      <div class="form-row">
+        <%= form.label :instagram_url, "Instagram URL：", class: "form-label" %>
+        <%= form.url_field :instagram_url, placeholder: "https://www.instagram.com/...", class: "form-input" %>
+      </div>
 
-<%= link_to "カレンダーに戻る", blogs_path %>
+      <div class="form-row">
+        <%= form.label :hp_url, "HP URL：", class: "form-label" %>
+        <%= form.url_field :hp_url, placeholder: "https://...", class: "form-input" %>
+      </div>
+
+      <div class="form-actions">
+        <%= form.submit "登録する", class: "form-submit-btn" %>
+        <%= link_to "キャンセル", blogs_path, class: "form-cancel-btn" %>
+      </div>
+    <% end %>
+  </main>
+</div>

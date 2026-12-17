@@ -1,24 +1,93 @@
-<h1>予定を編集</h1>
+<div class="form-page-wrapper">
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <%= link_to "首都圏大学祭一覧", root_path, class: "site-logo" %>
+        <span class="site-subcopy">管理画面</span>
+      </div>
+    </div>
+  </header>
 
-<%= form_with model: @blog do |form| %>
+  <main class="form-main-container">
+    <!-- 戻りリンク -->
+    <div class="form-back-nav">
+      <%= link_to "← 詳細ページに戻る", blog_path(@blog), class: "back-link" %>
+    </div>
 
-  <div>
-    <%= form.label :title, "タイトル" %>
-    <%= form.text_field :title %>
-  </div>
+    <!-- タイトル・サブテキスト -->
+    <div class="form-header">
+      <h1 class="form-title">学祭情報を編集</h1>
+      <p class="form-subtitle">登録済みの大学祭情報を更新します</p>
+    </div>
 
-  <div>
-    <%= form.label :start_time, "日時" %>
-    <%= form.datetime_local_field :start_time %>
-  </div>
+    <!-- 入力フォーム -->
+    <%= form_with model: @blog, class: "festival-form-box" do |form| %>
+      <div class="form-row">
+        <%= form.label :title, "学祭名：", class: "form-label" %>
+        <%= form.text_field :title, placeholder: "例：所沢キャンパス祭", class: "form-input" %>
+      </div>
 
-  <div>
-    <%= form.label :content, "内容" %>
-    <%= form.text_area :content %>
-  </div>
+      <div class="form-row">
+        <%= form.label :university_name, "大学名：", class: "form-label" %>
+        <%= form.text_field :university_name, placeholder: "例：早稲田大学 所沢キャンパス", class: "form-input" %>
+      </div>
 
-  <%= form.submit "更新する" %>
+      <div class="form-row">
+        <%= form.label :start_time, "日時：", class: "form-label" %>
+        <%= form.datetime_local_field :start_time, class: "form-input" %>
+      </div>
 
-<% end %>
+      <div class="form-row">
+        <%= form.label :prefecture, "都道府県：", class: "form-label" %>
+        <%= form.select :prefecture, ["東京都", "埼玉県", "神奈川県"], { include_blank: "選択してください" }, class: "form-input form-select" %>
+      </div>
+      <div class="form-row">
+        <%= form.label :category, "区分：", class: "form-label" %>
+        <%= form.select :category, ["国公立", "私立"], { include_blank: "選択してください" }, class: "form-input form-select" %>
+      </div>
 
-<%= link_to "カレンダーに戻る", blogs_path %>
+      <div class="form-row">
+        <%= form.label :access, "アクセス：", class: "form-label" %>
+        <%= form.text_field :access, placeholder: "例：西武池袋線「小手指駅」よりバスで約15分", class: "form-input" %>
+      </div>
+
+      <div class="form-row">
+        <%= form.label :latitude, "緯度：", class: "form-label" %>
+        <%= form.number_field :latitude, step: :any, placeholder: "例：35.7885", class: "form-input" %>
+      </div>
+
+      <div class="form-row">
+        <%= form.label :longitude, "経度：", class: "form-label" %>
+        <%= form.number_field :longitude, step: :any, placeholder: "例：139.3991", class: "form-input" %>
+      </div>
+
+      <div class="form-row">
+        <%= form.label :x_url, "X URL：", class: "form-label" %>
+        <%= form.url_field :x_url, placeholder: "https://x.com/...", class: "form-input" %>
+      </div>
+
+      <div class="form-row">
+        <%= form.label :instagram_url, "Instagram URL：", class: "form-label" %>
+        <%= form.url_field :instagram_url, placeholder: "https://www.instagram.com/...", class: "form-input" %>
+      </div>
+
+      <div class="form-row">
+        <%= form.label :hp_url, "HP URL：", class: "form-label" %>
+        <%= form.url_field :hp_url, placeholder: "https://...", class: "form-input" %>
+      </div>
+
+      <div class="form-actions">
+        <%= form.submit "更新する", class: "form-submit-btn" %>
+        <%= link_to "キャンセル", blog_path(@blog), class: "form-cancel-btn" %>
+      </div>
+    <% end %>
+
+    <!-- 削除ボタン（管理画面のみ表示） -->
+    <div style="margin-top: 24px; text-align: right;">
+      <%= button_to "この大学祭情報を削除する", blog_path(@blog), method: :delete,
+          data: { turbo_confirm: "本当に削除しますか？" },
+          style: "background: transparent; border: none; color: #DC2626; font-size: 13px; cursor: pointer; text-decoration: underline;" %>
+    </div>
+  </main>
+</div>

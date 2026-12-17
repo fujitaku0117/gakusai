@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_05_114248) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_17_034500) do
   create_table "blogs", force: :cascade do |t|
     t.string "title"
     t.datetime "start_time"
@@ -22,6 +22,9 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_05_114248) do
     t.string "x_url"
     t.string "instagram_url"
     t.string "hp_url"
+    t.float "latitude"
+    t.float "longitude"
+    t.string "category"
   end
 
   create_table "events", force: :cascade do |t|

@@ -1,7 +1,15 @@
 class BlogsController < ApplicationController
 
   def index
-    @blogs = Blog.all
+    today = Time.current.beginning_of_day
+    upcoming, past = Blog.all.partition { |b| b.start_time.present? && b.start_time >= today }
+
+    # これから開催：近い順（昇順）
+    upcoming.sort_by!(&:start_time)
+    # 終了済み：最近終わった順（降順）、日付未定は最後
+    past.sort_by! { |b| [b.start_time ? 0 : 1, b.start_time ? -b.start_time.to_i : 0] }
+
+    @blogs = upcoming + past
   end
 
   def new
@@ -53,7 +61,19 @@ class BlogsController < ApplicationController
   private
 
   def blog_params
-    params.require(:blog).permit(:title, :content, :start_time)
+    params.require(:blog).permit(
+      :title,
+      :start_time,
+      :university_name,
+      :prefecture,
+      :category,
+      :access,
+      :x_url,
+      :instagram_url,
+      :hp_url,
+      :latitude,
+      :longitude
+    )
   end
 
 end

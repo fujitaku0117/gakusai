@@ -6,6 +6,8 @@ export default class extends Controller {
   }
 
   connect() {
+    if (!window.L) return
+
     this.map = window.L.map(this.element)
 
     window.L.tileLayer(
@@ -17,15 +19,15 @@ export default class extends Controller {
     ).addTo(this.map)
 
     if (this.markersValue.length === 0) {
-      this.map.setView([35.6812, 139.7671], 13)
+      this.map.setView([35.6812, 139.7671], 11)
       return
     }
 
     const bounds = []
 
-    this.markersValue.forEach((event) => {
-      const lat = Number(event.latitude)
-      const lng = Number(event.longitude)
+    this.markersValue.forEach((blog) => {
+      const lat = Number(blog.latitude)
+      const lng = Number(blog.longitude)
 
       if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
         return
@@ -38,10 +40,12 @@ export default class extends Controller {
       const title = document.createElement("p")
       const link = document.createElement("a")
 
-      title.textContent = event.name
+      title.textContent = blog.name
+      title.style.margin = "0 0 6px"
+      title.style.fontWeight = "bold"
 
-      link.textContent = "イベント詳細を見る"
-      link.href = `/events/${event.id}`
+      link.textContent = "大学祭の詳細を見る"
+      link.href = `/blogs/${blog.id}`
 
       content.appendChild(title)
       content.appendChild(link)
@@ -57,6 +61,9 @@ export default class extends Controller {
       this.map.fitBounds(bounds, {
         padding: [30, 30]
       })
+    } else {
+      // 有効な緯度・経度が1件も登録されていない場合の初期位置（東京周辺）
+      this.map.setView([35.6812, 139.7671], 10)
     }
   }
 

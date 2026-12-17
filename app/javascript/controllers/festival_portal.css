@@ -1,0 +1,185 @@
+/* 詳細ページ（show.html.erb） */
+.detail-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+}
+
+.detail-main-container {
+  flex: 1;
+  width: 100%;
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 24px 24px 96px;
+  box-sizing: border-box;
+}
+
+/* 戻りリンク（左端配置） */
+.detail-back-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.detail-back-link {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.detail-back-link:hover {
+  color: var(--accent-teal);
+}
+
+.detail-nav-sep {
+  color: #CBD5E1;
+  font-size: 13px;
+}
+
+/* 中央640pxコンテンツ */
+.detail-content-box {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* 都道府県文字色 */
+.detail-prefecture {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pref-tokyo { color: #0369A1; }
+.pref-saitama { color: #047857; }
+.pref-kanagawa { color: #4338CA; }
+.pref-default { color: var(--accent-teal); }
+
+/* 大学名・大学祭名 */
+.detail-univ-name {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.detail-fest-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-main);
+}
+
+/* 区切り線（幅640px） */
+.detail-divider {
+  border: none;
+  border-top: 1px solid var(--border-light);
+  margin: 24px 0;
+}
+
+/* 基本情報リスト */
+.detail-info-list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-info-row {
+  display: flex;
+  align-items: baseline;
+}
+
+.detail-info-label {
+  width: 100px;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.detail-info-value {
+  margin: 0;
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+.detail-date-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-teal);
+}
+
+/* 公式情報・SNSリンク */
+.detail-sns-heading {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-teal);
+}
+
+.detail-sns-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.sns-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: opacity 0.15s, background-color 0.15s;
+}
+
+.sns-btn-primary {
+  background-color: var(--accent-teal);
+  color: #FFFFFF;
+}
+
+.sns-btn-primary:hover {
+  background-color: var(--accent-teal-hover);
+}
+
+.sns-btn-secondary {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: var(--text-main);
+}
+
+.sns-btn-secondary:hover {
+  background-color: #F1F5F9;
+}
+
+.sns-btn-disabled {
+  background-color: #F1F5F9;
+  border: 1px solid var(--border-light);
+  color: #94A3B8;
+  font-size: 12px;
+  cursor: default;
+}
+
+/* スマホ対応 */
+@media (max-width: 640px) {
+  .detail-fest-title {
+    font-size: 22px;
+  }
+  .detail-info-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .detail-sns-buttons {
+    grid-template-columns: 1fr;
+  }
+}
